@@ -1,2 +1,8 @@
-# TPZ-V5
-TPZ V5 — Development and Testing
+# TPZ V5 — Publishing Edition (foundation)
+Test in a separate GitHub Pages repository first. Upload contents, not the enclosing folder. No CNAME is included intentionally; preserve the live repository CNAME when eventually replacing V4.
+
+Open /admin/ on the test site to edit appearance, sections, records and release windows. Drafts stay in browser storage; export content.json and upload it to the repository root to publish. Import the current content.json before editing on another device. Back up drafts separately (browser storage can be cleared). Upload media to assets/ through GitHub and enter paths such as assets/photo.webp. Public article links use #record/TPZ-001. Use stable IDs. Draft records are excluded from exported public content. Existing V4 archive summaries are migrated; full articles are not invented. Home field note and About remain in index.html.
+
+This is a static publishing foundation, not authenticated CMS. The studio cannot write to GitHub. Anyone can open its local editor but cannot publish to your repository without GitHub permissions. Unlisted and timed records are visible in public JSON/source; timing uses visitor clock and is not secure. Do not store secrets, solutions, personal information or genuinely confidential material in public files. No submission backend, secure validation, invitation system, progress tracking, or actual mystery is implemented. External links can be added to records; use safe public resources. Timed records appear on navigation/reload; archive refreshes every 15 seconds. Use a backend for authoritative timing and private future content later.
+
+Local preview: python -m http.server 8000 from this folder, then open http://localhost:8000/ and /admin/. Do not open index.html directly from disk because fetch requires HTTP.

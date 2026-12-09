@@ -1,0 +1,139 @@
+{
+  "appearance": {
+    "background": "assets/coast.webp",
+    "crest": "assets/crest-gold.png",
+    "tagline": "A BROADER REALITY AWAITS"
+  },
+  "sections": [
+    {
+      "id": "manuscripts",
+      "title": "Manuscripts",
+      "description": "The twelve scrolls",
+      "image": "assets/manuscripts.webp",
+      "layout": "cards",
+      "visible": true
+    },
+    {
+      "id": "research",
+      "title": "Research",
+      "description": "Beyond ordinary perception",
+      "image": "assets/research.webp",
+      "layout": "cards",
+      "visible": true
+    },
+    {
+      "id": "locations",
+      "title": "Locations",
+      "description": "Places within the record",
+      "image": "assets/locations.webp",
+      "layout": "cards",
+      "visible": true
+    },
+    {
+      "id": "transmissions",
+      "title": "Transmissions",
+      "description": "Dispatches and correspondence",
+      "image": "assets/transmissions.webp",
+      "layout": "cards",
+      "visible": true
+    }
+  ],
+  "records": [
+    {
+      "id": "TPZ-001",
+      "title": "The Yonaguni Discovery",
+      "section": "manuscripts",
+      "summary": "1949 \u00b7 Ryukyu Archipelago",
+      "body": "",
+      "image": "",
+      "visibility": "public",
+      "start": "",
+      "end": "",
+      "links": []
+    },
+    {
+      "id": "TPZ-012",
+      "title": "The Twelve Manuscripts",
+      "section": "manuscripts",
+      "summary": "Primary sources \u00b7 Translation pending",
+      "body": "",
+      "image": "",
+      "visibility": "public",
+      "start": "",
+      "end": "",
+      "links": []
+    },
+    {
+      "id": "TPZ-033",
+      "title": "The Tristimulus",
+      "section": "research",
+      "summary": "Perception \u00b7 Temporal awareness",
+      "body": "",
+      "image": "",
+      "visibility": "public",
+      "start": "",
+      "end": "",
+      "links": []
+    },
+    {
+      "id": "TPZ-049",
+      "title": "Yonaguni Island",
+      "section": "locations",
+      "summary": "24.4667\u00b0 N \u00b7 122.9167\u00b0 E",
+      "body": "",
+      "image": "",
+      "visibility": "public",
+      "start": "",
+      "end": "",
+      "links": []
+    },
+    {
+      "id": "TPZ-080",
+      "title": "Renval Sanchez",
+      "section": "research",
+      "summary": "1980 lecture \u00b7 Interpretations",
+      "body": "",
+      "image": "",
+      "visibility": "public",
+      "start": "",
+      "end": "",
+      "links": []
+    },
+    {
+      "id": "TPZ-109",
+      "title": "The Valley of the Shadow",
+      "section": "transmissions",
+      "summary": "Signal record \u00b7 Status unknown",
+      "body": "",
+      "image": "",
+      "visibility": "public",
+      "start": "",
+      "end": "",
+      "links": []
+    },
+    {
+      "id": "TPZ-201",
+      "title": "The Louvre Papers",
+      "section": "research",
+      "summary": "2009 \u00b7 Future-origin claim",
+      "body": "",
+      "image": "",
+      "visibility": "public",
+      "start": "",
+      "end": "",
+      "links": []
+    },
+    {
+      "id": "TPZ-219",
+      "title": "The Split Theory",
+      "section": "research",
+      "summary": "2019 \u00b7 Anonymous correspondence",
+      "body": "",
+      "image": "",
+      "visibility": "public",
+      "start": "",
+      "end": "",
+      "links": []
+    }
+  ]
+}
