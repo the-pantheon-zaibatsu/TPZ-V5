@@ -43,7 +43,7 @@
       "description": "",
       "image": "https://static.wikia.nocookie.net/tekken/images/c/c2/TK8_Heihachi_Render.jpg/revision/latest?cb=20241001053733&path-prefix=en",
       "layout": "cards",
-      "visible": false
+      "visible": true
     },
     {
       "id": "section-1796788554657",
