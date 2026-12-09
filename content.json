@@ -22,6 +22,14 @@
       "visible": true
     },
     {
+      "id": "section-1796788492103",
+      "title": "Juno Zaibatsu",
+      "description": "this is a test",
+      "image": "https://static.wikia.nocookie.net/tekken/images/c/c2/TK8_Heihachi_Render.jpg/revision/latest?cb=20241001053733&path-prefix=en",
+      "layout": "cards",
+      "visible": true
+    },
+    {
       "id": "locations",
       "title": "Locations",
       "description": "Places within the record",
@@ -38,15 +46,15 @@
       "visible": true
     },
     {
-      "id": "section-1796788492103",
-      "title": "Juno Zaibatsu",
+      "id": "section-1796788554657",
+      "title": "New section",
       "description": "",
-      "image": "https://static.wikia.nocookie.net/tekken/images/c/c2/TK8_Heihachi_Render.jpg/revision/latest?cb=20241001053733&path-prefix=en",
+      "image": "assets/coast.webp",
       "layout": "cards",
-      "visible": true
+      "visible": false
     },
     {
-      "id": "section-1796788554657",
+      "id": "section-1796789067455",
       "title": "New section",
       "description": "",
       "image": "assets/coast.webp",
